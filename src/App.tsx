@@ -1,5 +1,6 @@
 import { BrowserRouter as Routers } from "react-router-dom"
 import { ThemeProvider, DefaultTheme } from "styled-components"
+import { SpeedInsights } from "@vercel/speed-insights/react"
 import Header from "./components/Header"
 import { PasswordProvider } from "./context/PasswordContext"
 import { RandomCharProvider } from "./context/RandomCharContext"
@@ -28,6 +29,7 @@ export default function App() {
             <Header toggleTheme={toggleTheme}/>
             <Router />
           </Routers>
+          <SpeedInsights />
         </ThemeProvider>
       </PasswordProvider>
     </RandomCharProvider>
